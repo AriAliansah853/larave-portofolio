@@ -1,0 +1,28 @@
+{
+    "profile": {
+        "image": "profile.jpeg",
+        "name": "Ari Aliansah",
+        "profession": "Full Stack Developer",
+        "phone": "+6289516886048",
+        "email": "aliansah628@gmail.com",
+        "location": "Bogor, Indonesia",
+        "facebook_url": "",
+        "instagram_url": "",
+        "twitter_url": "",
+        "linkedin_url": "",
+        "cv_url": ""
+    },
+    "about": {
+        "heading": "A little about me",
+        "description": "I’m a passionate web developer with a knack for turning complex ideas into user-friendly digital experiences. My enthusiasm for coding is matched only by my drive to stay ahead of industry trends and emerging technologies. Whether it's building responsive websites or crafting interactive applications, I thrive on challenges and find joy in creating seamless, engaging user experiences.Collaboration is at the heart of my approach. I value open communication and teamwork, believing that the best solutions emerge when diverse perspectives come together. My problem-solving mindset ensures that I tackle obstacles with creativity and persistence, always looking for the most effective and efficient solutions.Detail-oriented and committed to excellence, I balance technical precision with a keen sense of design aesthetics. My goal is not just to meet project requirements but to exceed expectations and deliver products that stand out."
+    },
+    "service": {
+        "heading": "What I do!",
+        "items": [
+            "Web Development",
+            "",
+            "",
+            ""
+        ]
+    }
+}

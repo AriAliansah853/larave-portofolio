@@ -1,0 +1,41 @@
+{
+    "heading": "Work Experience",
+    "items": [
+        {
+            "company": "FUSE GROUP",
+            "position": "Software Engineer",
+            "date": "May 2024 - Present",
+            "description": "Working as a Software Engineer focusing on development and maintenance of applications at FUSE GROUP, contributing to projects on-site in Jakarta."
+        },
+        {
+            "company": "Delamibrands",
+            "position": "C# Developer",
+            "date": "Jan 2024 - Apr 2024",
+            "description": "Maintained and added features for POS, SROM, 707 SOS, ORBIT, ATMOS, Form Request, and Critical Path applications using C# and Microsoft SQL Server, including SSRS reporting."
+        },
+        {
+            "company": "Diloka.com",
+            "position": "Web Developer",
+            "date": "Feb 2023 - Jan 2024",
+            "description": "Created CMS systems and product sales websites for JAFRA.co.id, Hemico, and One Way, ensuring responsive and scalable solutions."
+        },
+        {
+            "company": "Cekpremi.com",
+            "position": "Local R&D",
+            "date": "Aug 2020 - Feb 2023",
+            "description": "Developed and maintained NuCar-Lazisnu website and referral applications. Enhanced existing applications per PM requests, maintained systems, built APIs, performed program testing, and integrated APIs with other projects. Utilized Jira and Sprint Ticket System."
+        },
+        {
+            "company": "PT. Reventon Mitra Pratama",
+            "position": "Junior Developer",
+            "date": "Aug 2018 - Aug 2020",
+            "description": "Developed and maintained applications such as Super, Cemot, CIT (Inventory), LegasSystem, SIM Admin, Koinworks, and Premi Check website. Created APIs, performed program testing, and integrated APIs with other projects using Jira and Sprint Ticket System."
+        },
+        {
+            "company": "CV. Buana Creative",
+            "position": "Programmer",
+            "date": "Jun 2017 - Aug 2017",
+            "description": "Worked as a part-time programmer focusing on Visual Basic .NET (VB.NET) projects."
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+# Dependencies
+/node_modules
+/vendor
+
+# Laravel runtime (dibuat ulang di container)
+/storage
+/bootstrap/cache
+
+# Vite build output (dibuat ulang di container)
+/public/build
+
+# Logs & cache
+npm-debug.log
+yarn.lock
+pnpm-lock.yaml
+
+# Git
+.git
+.gitignore

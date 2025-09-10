@@ -1,0 +1,26 @@
+app = "itam1087"  # ganti sesuai nama app kamu
+
+[build]
+  dockerfile = "Dockerfile"
+
+[env]
+  APP_ENV = "production"
+  APP_URL = "https://itam1087.fly.dev"
+  APP_KEY = "base64:nps3TRjUP0WmrHPMaQcaBOYsulUNuQU0SXJkFtFm0D8="
+  LOG_CHANNEL = "stderr"
+  DB_CONNECTION = "pgsql"
+  DB_SSLMODE = "require"
+  SESSION_DRIVER = "database"
+  CACHE_STORE = "database"
+
+[[services]]
+  internal_port = 8080
+  protocol = "tcp"
+
+  [[services.ports]]
+    handlers = ["http"]
+    port = 80
+
+  [[services.ports]]
+    handlers = ["tls", "http"]
+    port = 443
