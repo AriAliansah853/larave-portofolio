@@ -1,4 +1,4 @@
-<x-layout>
+<x-layout :profile="$profile" :about="$about" :service="$service">
     {{-- Services start  --}}
     <div class="space-y-8">
         <h2 class="text-4xl font-semibold text-white">{{ $heading }}</h2>

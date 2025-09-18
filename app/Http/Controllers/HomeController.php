@@ -11,5 +11,6 @@ class HomeController extends Controller
   {
     $data = Storage::disk('data')->json('home.json');
     return view('pages.home', $data);
+    
   }
 }

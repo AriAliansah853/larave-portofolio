@@ -10,6 +10,7 @@ class ExperienceController extends Controller
   public function __invoke()
   {
     $data = Storage::disk('data')->json('experience.json');
+    // dd($data);
     return view('pages.experience', $data);
   }
 }

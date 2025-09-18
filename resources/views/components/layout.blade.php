@@ -1,3 +1,4 @@
+{{-- @props(['profile', 'about' => null, 'service' => null]) --}}
 <!DOCTYPE html>
 <html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
 

@@ -19,13 +19,11 @@ class AppServiceProvider extends ServiceProvider
     /**
      * Bootstrap any application services.
      */
-    public function boot()
+    public function boot(): void
     {
-        if (app()->runningInConsole()) {
-            return; // skip saat build
-        }
-
-        // baru load setting dari DB
-        config(['app.name' => config('settings')['app_name'] ?? 'Laravel']);
+        View::composer('*', function ($view) {
+            $data = Storage::disk('data')->json('home.json');
+            $view->with($data);
+        });
     }
 }
