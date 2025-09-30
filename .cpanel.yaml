@@ -1,0 +1,36 @@
+deployment:
+  tasks:
+    # Tentukan folder tujuan deploy (ganti sesuai akun hostingmu)
+    - export DEPLOYPATH=/home/aris7952/larave-portofolio
+
+    # Copy semua file Laravel ke folder tujuan
+    - /bin/cp -R app $DEPLOYPATH
+    - /bin/cp -R bootstrap $DEPLOYPATH
+    - /bin/cp -R config $DEPLOYPATH
+    - /bin/cp -R database $DEPLOYPATH
+    - /bin/cp -R public $DEPLOYPATH
+    - /bin/cp -R resources $DEPLOYPATH
+    - /bin/cp -R routes $DEPLOYPATH
+    - /bin/cp -R artisan $DEPLOYPATH
+    - /bin/cp -R composer.json $DEPLOYPATH
+    - /bin/cp -R composer.lock $DEPLOYPATH
+    - /bin/cp -R package.json $DEPLOYPATH
+    - /bin/cp -R vite.config.js $DEPLOYPATH
+
+    # Jalankan composer install di server
+    - cd $DEPLOYPATH
+    - /opt/cpanel/composer/bin/composer install --no-dev --optimize-autoloader
+
+    # Jalankan migrasi database (opsional, kalau mau otomatis migrate)
+    # - php artisan migrate --force
+
+    # Cache config, route, dan view biar lebih cepat
+    - php artisan config:clear
+    - php artisan config:cache
+    - php artisan route:clear
+    - php artisan route:cache
+    - php artisan view:clear
+    - php artisan view:cache
+
+    # Buat symlink storage
+    - php artisan storage:link
