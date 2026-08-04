@@ -1,31 +1,26 @@
 <x-layout :profile="$profile" :about="$about" :service="$service">
-    {{-- Services start  --}}
-    <div class="space-y-8">
-        <h2 class="text-4xl font-semibold text-white">{{ $heading }}</h2>
-        <ol class="border-l-2 border-white/20">
+    <section class="space-y-10">
+        <div class="grid gap-8 lg:grid-cols-[0.95fr_0.7fr]">
+            <div class="space-y-4">
+                <h2 class="text-4xl font-semibold text-white">{{ $heading }}</h2>
+                    <p class="max-w-3xl text-sm leading-7 text-slate-400">Timeline karir modern dengan hierarki visual kuat, kartu bersih, dan konteks untuk setiap pencapaian.</p>
+                </div>
+                <div class="glass-panel rounded-[2rem] border border-white/10 p-8 shadow-[0_30px_80px_-30px_rgba(0,0,0,0.65)]">
+                    <p class="text-sm uppercase tracking-[0.35em] text-fuchsia-300">Sorotan pengalaman</p>
+                    <p class="mt-4 text-slate-300">Saya membantu tim membangun produk web yang halus dengan performa kuat, kode yang mudah dipelihara, dan sistem desain modern.</p>
+        <div class="space-y-6">
             @foreach ($items as $item)
-                <li>
-                    <div class="relative md:flex flex-start pl-6 mb-6">
-                        <div
-                            class="bg-accent absolute left-0 top-1/2 -translate-y-1/2 size-4 flex items-center justify-center rounded-full -ml-2">
+                <article class="glass-panel rounded-[2rem] border border-white/10 p-8 shadow-[0_30px_80px_-30px_rgba(0,0,0,0.65)]">
+                    <div class="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
+                        <div>
+                            <div class="text-lg font-semibold text-white">{{ $item['position'] }}</div>
+                            <div class="mt-2 text-sm text-slate-400">{{ $item['company'] }}</div>
                         </div>
-
-                        <div class="p-6 rounded-lg shadow-lg bg-zinc-900">
-                            <div class="flex justify-between items-center">
-                                <div class="text-white text-xl font-bold">{{ $item['position'] }}</div>
-                                <div class="inline-block text-xs text-accent/70 bg-accent/10 rounded-md px-4 py-1">
-                                    {{ $item['date'] }}</div>
-                            </div>
-                            <div class="mt-1 text-white/70">{{ $item['company'] }}</div>
-
-                            <p class="text-sm/relaxed mt-4">
-                                {{ $item['description'] }}
-                            </p>
-                        </div>
+                        <span class="inline-flex rounded-full bg-white/5 px-4 py-2 text-sm uppercase tracking-[0.35em] text-slate-300">{{ $item['date'] }}</span>
                     </div>
-                </li>
+                    <p class="mt-6 text-slate-300">{{ $item['description'] }}</p>
+                </article>
             @endforeach
-        </ol>
-    </div>
-    {{-- Services end  --}}
+        </div>
+    </section>
 </x-layout>

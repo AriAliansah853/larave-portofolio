@@ -1,41 +1,41 @@
 {
-    "heading": "Work Experience",
+    "heading": "Pengalaman Kerja",
     "items": [
         {
             "company": "FUSE GROUP",
-            "position": "Software Engineer",
-            "date": "May 2024 - Present",
-            "description": "Working as a Software Engineer focusing on development and maintenance of applications at FUSE GROUP, contributing to projects on-site in Jakarta."
+            "position": "Insinyur Perangkat Lunak",
+            "date": "Mei 2024 - Sekarang",
+            "description": "Bekerja sebagai Insinyur Perangkat Lunak dengan fokus pada pengembangan dan pemeliharaan aplikasi di FUSE GROUP, serta berkontribusi pada proyek-proyek onsite di Jakarta."
         },
         {
             "company": "Delamibrands",
-            "position": "C# Developer",
+            "position": "Pengembang C#",
             "date": "Jan 2024 - Apr 2024",
-            "description": "Maintained and added features for POS, SROM, 707 SOS, ORBIT, ATMOS, Form Request, and Critical Path applications using C# and Microsoft SQL Server, including SSRS reporting."
+            "description": "Memelihara dan menambahkan fitur untuk aplikasi POS, SROM, 707 SOS, ORBIT, ATMOS, Form Request, dan Critical Path menggunakan C# dan Microsoft SQL Server, termasuk pelaporan SSRS."
         },
         {
             "company": "Diloka.com",
-            "position": "Web Developer",
+            "position": "Pengembang Web",
             "date": "Feb 2023 - Jan 2024",
-            "description": "Created CMS systems and product sales websites for JAFRA.co.id, Hemico, and One Way, ensuring responsive and scalable solutions."
+            "description": "Membuat sistem CMS dan website penjualan produk untuk JAFRA.co.id, Hemico, dan One Way, memastikan solusi yang responsif dan skalabel."
         },
         {
             "company": "Cekpremi.com",
-            "position": "Local R&D",
-            "date": "Aug 2020 - Feb 2023",
-            "description": "Developed and maintained NuCar-Lazisnu website and referral applications. Enhanced existing applications per PM requests, maintained systems, built APIs, performed program testing, and integrated APIs with other projects. Utilized Jira and Sprint Ticket System."
+            "position": "Peneliti & Pengembang Lokal",
+            "date": "Agu 2020 - Feb 2023",
+            "description": "Mengembangkan dan memelihara website NuCar-Lazisnu serta aplikasi referral. Meningkatkan aplikasi yang ada sesuai permintaan PM, memelihara sistem, membangun API, melakukan pengujian program, dan mengintegrasikan API dengan proyek lain. Menggunakan Jira dan Sprint Ticket System."
         },
         {
             "company": "PT. Reventon Mitra Pratama",
-            "position": "Junior Developer",
-            "date": "Aug 2018 - Aug 2020",
-            "description": "Developed and maintained applications such as Super, Cemot, CIT (Inventory), LegasSystem, SIM Admin, Koinworks, and Premi Check website. Created APIs, performed program testing, and integrated APIs with other projects using Jira and Sprint Ticket System."
+            "position": "Pengembang Junior",
+            "date": "Agu 2018 - Agu 2020",
+            "description": "Mengembangkan dan memelihara aplikasi seperti Super, Cemot, CIT (Inventory), LegasSystem, SIM Admin, Koinworks, dan website Premi Check. Membuat API, melakukan pengujian program, dan mengintegrasikan aplikasi menggunakan Jira dan Sprint Ticket System."
         },
         {
             "company": "CV. Buana Creative",
             "position": "Programmer",
-            "date": "Jun 2017 - Aug 2017",
-            "description": "Worked as a part-time programmer focusing on Visual Basic .NET (VB.NET) projects."
+            "date": "Jun 2017 - Agu 2017",
+            "description": "Bekerja sebagai programmer paruh waktu dengan fokus pada proyek Visual Basic .NET (VB.NET)."
         }
     ]
 }

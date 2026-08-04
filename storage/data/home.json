@@ -2,27 +2,27 @@
     "profile": {
         "image": "profile.jpeg",
         "name": "Ari Aliansah",
-        "profession": "Full Stack Developer",
+        "profession": "Insinyur Perangkat Lunak",
         "phone": "+6289516886048",
         "email": "aliansah628@gmail.com",
         "location": "Bogor, Indonesia",
         "facebook_url": "",
         "instagram_url": "",
-        "twitter_url": "",
-        "linkedin_url": "",
+        "github_url": "https://github.com/AriAliansah853",
+        "linkedin_url": "https://www.linkedin.com/in/ari-aliansah-a7b51b176",
         "cv_url": ""
     },
     "about": {
-        "heading": "A little about me",
-        "description": "I’m a passionate web developer with a knack for turning complex ideas into user-friendly digital experiences. My enthusiasm for coding is matched only by my drive to stay ahead of industry trends and emerging technologies. Whether it's building responsive websites or crafting interactive applications, I thrive on challenges and find joy in creating seamless, engaging user experiences.Collaboration is at the heart of my approach. I value open communication and teamwork, believing that the best solutions emerge when diverse perspectives come together. My problem-solving mindset ensures that I tackle obstacles with creativity and persistence, always looking for the most effective and efficient solutions.Detail-oriented and committed to excellence, I balance technical precision with a keen sense of design aesthetics. My goal is not just to meet project requirements but to exceed expectations and deliver products that stand out."
+        "heading": "Sedikit tentang saya",
+        "description": "Saya adalah pengembang web yang bersemangat dengan kemampuan mengubah ide kompleks menjadi pengalaman digital yang mudah digunakan. Semangat saya terhadap pemrograman dipadukan dengan dorongan untuk selalu mengikuti tren industri dan teknologi terbaru. Baik saat membangun situs web responsif maupun aplikasi interaktif, saya menikmati tantangan dan menciptakan pengalaman pengguna yang halus dan menarik. Kolaborasi adalah inti dari pendekatan saya. Saya menghargai komunikasi terbuka dan kerja tim, karena solusi terbaik muncul saat beragam perspektif bersatu. Pola pikir pemecahan masalah membuat saya menghadapi hambatan dengan kreativitas dan ketekunan, selalu mencari solusi yang paling efektif dan efisien. Detail-oriented dan berkomitmen pada keunggulan, saya memadukan presisi teknis dengan estetika desain. Tujuan saya bukan sekadar memenuhi kebutuhan proyek, tetapi melampaui ekspektasi dan menghasilkan produk yang menonjol."
     },
     "service": {
-        "heading": "What I do!",
+        "heading": "Apa yang saya lakukan!",
         "items": [
-            "Web Development",
-            "QA Automation",
-            "",
-            ""
+            "Pengembangan Web",
+            "Otomasi QA",
+            "Desain UI/UX",
+            "Optimisasi Performa"
         ]
     }
 }
