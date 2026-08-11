@@ -9,7 +9,8 @@ class ProjectController extends Controller
 {
   public function index()
   {
-    $data = Storage::disk('data')->json('projects.json');
+    $contents = Storage::disk('data')->get('projects.json');
+    $data = $contents ? json_decode($contents, true) : [];
     return view('pages.projects', $data);
   }
   
@@ -17,7 +18,8 @@ class ProjectController extends Controller
   {
     $project = [];
 
-    $data = Storage::disk('data')->json('projects.json');
+    $contents = Storage::disk('data')->get('projects.json');
+    $data = $contents ? json_decode($contents, true) : [];
     foreach($data['items'] as $item){
     if($item['id'] == $id){
       $project = $item;

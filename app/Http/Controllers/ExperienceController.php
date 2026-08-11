@@ -9,8 +9,8 @@ class ExperienceController extends Controller
 {
   public function __invoke()
   {
-    $data = Storage::disk('data')->json('experience.json');
-    // dd($data);
+    $contents = Storage::disk('data')->get('experience.json');
+    $data = $contents ? json_decode($contents, true) : [];
     return view('pages.experience', $data);
   }
 }

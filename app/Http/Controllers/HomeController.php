@@ -9,8 +9,8 @@ class HomeController extends Controller
 {
   public function __invoke()
   {
-    $data = Storage::disk('data')->json('home.json');
+    $contents = Storage::disk('data')->get('home.json');
+    $data = $contents ? json_decode($contents, true) : [];
     return view('pages.home', $data);
-    
   }
 }

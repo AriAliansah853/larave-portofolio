@@ -22,8 +22,9 @@ class AppServiceProvider extends ServiceProvider
     public function boot(): void
     {
         View::composer('*', function ($view) {
-            $data = Storage::disk('data')->json('home.json');
-            $view->with($data);
+            $contents = Storage::disk('data')->get('home.json');
+            $data = $contents ? json_decode($contents, true) : [];
+            $view->with($data ?? []);
         });
     }
 }

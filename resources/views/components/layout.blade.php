@@ -162,6 +162,8 @@
                                     class="{{ request()->routeIs('experience') ? 'bg-accent/10 text-accent/70 border-accent/20' : 'bg-zinc-900 text-white/70 border-zinc-800' }} border-2 px-6 py-2 rounded">Pengalaman</a>
                                 <a href="{{ route('project') }}"
                                     class="{{ request()->routeIs('project') || request()->routeIs('project.show') ? 'bg-accent/10 text-accent/70 border-accent/20' : 'bg-zinc-900 text-white/70 border-zinc-800' }} border-2 px-6 py-2 rounded">Portofolio</a>
+                                <a href="{{ route('cv') }}"
+                                    class="{{ request()->routeIs('cv') ? 'bg-accent/10 text-accent/70 border-accent/20' : 'bg-zinc-900 text-white/70 border-zinc-800' }} border-2 px-6 py-2 rounded">CV</a>
                             </x-card>
                             {{-- Navigation end --}}
 

@@ -2,7 +2,7 @@
     "profile": {
         "image": "profile.jpeg",
         "name": "Ari Aliansah",
-        "profession": "Insinyur Perangkat Lunak",
+        "profession": "Software Engineer",
         "phone": "+6289516886048",
         "email": "aliansah628@gmail.com",
         "location": "Bogor, Indonesia",
@@ -21,7 +21,6 @@
         "items": [
             "Pengembangan Web",
             "Otomasi QA",
-            "Desain UI/UX",
             "Optimisasi Performa"
         ]
     }
